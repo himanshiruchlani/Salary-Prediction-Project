@@ -58,8 +58,6 @@ prediction.
 
 **Himanshi Ruchlani**
 
-GitHub: https://github.com/your-username
-
 ## License
 
 This project is for educational purposes.
